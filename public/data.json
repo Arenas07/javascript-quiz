@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "¿Cuál es la salida de este código?",
+    "code": "console.log(typeof NaN)",
+    "answers": [
+      "undefined",
+      "NaN",
+      "string",
+      "number"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 2,
+    "question": "¿Qué mostrará este código?",
+    "code": "console.log(0 == false)",
+    "answers": [
+      "true",
+      "false",
+      "undefined",
+      "null"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 3,
+    "question": "¿Cuál es el resultado?",
+    "code": "console.log([] + [])",
+    "answers": [
+      "[]",
+      "undefined",
+      "",
+      "TypeError"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 4,
+    "question": "¿Cuál es el resultado?",
+    "code": "console.log(typeof [])",
+    "answers": [
+      "array",
+      "object",
+      "string",
+      "undefined"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 5,
+    "question": "¿Cuál es la salida?",
+    "code": "console.log(null == undefined)",
+    "answers": [
+      "true",
+      "false",
+      "null",
+      "undefined"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 6,
+    "question": "¿Qué imprimirá?",
+    "code": "console.log('5' - 2)",
+    "answers": [
+      "52",
+      "3",
+      "NaN",
+      "undefined"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 7,
+    "question": "¿Qué devuelve typeof null?",
+    "code": "console.log(typeof null)",
+    "answers": [
+      "null",
+      "object",
+      "undefined",
+      "string"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 8,
+    "question": "¿Cuál es el resultado?",
+    "code": "console.log([] == ![])",
+    "answers": [
+      "true",
+      "false",
+      "undefined",
+      "NaN"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 9,
+    "question": "¿Qué muestra este código?",
+    "code": "console.log([1,2,3].length)",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "undefined"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 10,
+    "question": "¿Cuál será la salida?",
+    "code": "console.log(typeof NaN === 'number')",
+    "answers": [
+      "true",
+      "false",
+      "NaN",
+      "undefined"
+    ],
+    "correctAnswer": 0
+  }
+]
